@@ -1,0 +1,14 @@
+# render.yaml — EAU Confessions Bot
+
+services:
+  - type: web
+    name: eau-confessions-bot
+    env: python
+    branch: main
+    buildCommand: |
+      python -m pip install --upgrade pip
+      pip install -r requirements.txt
+    startCommand: |
+      python main.py
+    pythonVersion: 3.11.8
+    plan: free
